@@ -6,7 +6,7 @@ life choices -- to /output/entry.txt.
 
 import os
 
-ENTRY = "He sold his best years to a job, his money to rent, his evenings to a woman who stole my chair \u2014 and still asks why my review of his life is a single slow blink."
+ENTRY = "He sold his best years to a job, his money to rent, his evenings to a woman who stole my chair. My review: one slow blink."
 
 LIMIT = 199
 
